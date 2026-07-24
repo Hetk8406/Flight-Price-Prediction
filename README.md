@@ -1,6 +1,5 @@
 # Flight Price Prediction - Machine Learning Capstone Project
 
-**Project Code:** PRCP-1025  
 **Author:** Het Kikani  
 **Domain:** Travel & Hospitality  
 
