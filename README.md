@@ -7,6 +7,18 @@ An end-to-end Data Science capstone project focusing on predicting flight ticket
 
 ---
 
+## 🖼️ Dashboard Screenshots
+
+![Dashboard Overview](./Flight%20Price%20Prediction/DS11-1.png)
+
+![Prediction Results & Model Info](./Flight%20Price%20Prediction/DS11-2.png)
+
+![Dataset Overview & Exploratory Charts](./Flight%20Price%20Prediction/DS11-3.png)
+
+![Analytics & Visualizations](./Flight%20Price%20Prediction/DS11-4.png)
+
+---
+
 ## 📊 Project Architecture
 
 1. **Jupyter Notebook (`Flight_Price_Prediction.ipynb`)**:
@@ -67,6 +79,11 @@ Open `Flight_Price_Prediction.ipynb` in Jupyter Notebook or JupyterLab to inspec
 ├── app.py                      # Standalone Dashboard Application Server
 ├── Flight_Fare.xlsx            # Raw flight fare dataset
 ├── Flight_Price_Prediction.ipynb # Jupyter notebook containing the full workflow
+├── Flight Price Prediction/    # Dashboard Screenshots
+│   ├── DS11-1.png
+│   ├── DS11-2.png
+│   ├── DS11-3.png
+│   └── DS11-4.png
 ├── .gitignore                  # Git ignore file for pycache and checkpoints
 ├── README.md                   # Project documentation
 ├── assets/
